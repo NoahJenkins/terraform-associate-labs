@@ -3,8 +3,8 @@ variable "subnet_config" {
   description = "Map of subnet configurations"
   type        = map(string)
   default = {
-    "public"   = "10.0.1.0/24"
-    "private1" = "10.0.2.0/24"
+    "public"   = "10.0.10.0/24"
+    "private1" = "10.0.20.0/24"
     # <-- Removed "private2" subnet
   }
 }
