@@ -170,8 +170,6 @@ output "combined_info" {
   value       = "${data.aws_caller_identity.current.account_id}-${data.aws_region.current.region}"
   sensitive   = true
 }
-```
-
 ### 7. Initialize and Apply Test Configuration
 
 Initialize and apply the test configuration:
